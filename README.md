@@ -2,8 +2,6 @@
 
 # Coachmark
 
-**Proof of concept.** I use it myself, but it isn't fully developed yet.
-
 The best way to see it is the live demo:
 
 ### [Try the demo: background-ai-coach.vercel.app](https://background-ai-coach.vercel.app)
@@ -108,7 +106,7 @@ The full system diagram is on the [FigJam board](https://www.figma.com/board/Dan
 
 The design also leaves room for an optional private cloud model for harder decisions. It would run in a sealed environment that keeps no logs and that we can't read.
 
-## What the proof of concept covers
+## What's built so far
 
 - It builds the Mac half of the design. The daily catalog service isn't built yet. In its place is a hand-picked catalog of 31 tools and features, checked against vendor pages on Oct 15, 2026.
 - Skills are in the design but aren't in the prototype's catalog yet. MCP servers, connectors and features inside ChatGPT, Claude and Gemini are.
